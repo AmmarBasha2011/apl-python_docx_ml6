@@ -1,20 +1,20 @@
 {
-  "name": "python_docx_ml6",
-  "package": "python-docx-ml6",
-  "version": "1.0.0",
-  "title": "مكتبة python_docx_ml6 — مكتبة docx للغة APL للغة APL",
-  "description": "مكتبة docx للغة APL. كلمات عربية للغة APL تلف حزمة docx.",
-  "entry": "python_docx_ml6_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-docx-ml6"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_docx_ml6"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_docx_ml6"
+ "name": "python_docx_ml6",
+ "package": "python-docx-ml6",
+ "version": "1.0.0",
+ "title": "مكتبة python_docx_ml6 للغة APL",
+ "description": "مكتبة docx للغة APL. كلمات عربية للغة APL تلف حزمة docx.",
+ "entry": "python_docx_ml6_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-docx-ml6"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_docx_ml6"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_docx_ml6"
 }
