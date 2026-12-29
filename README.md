@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة python_docx_ml6 للغة APL
 
 مكتبة docx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docx`.
